@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do You Love Me? ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="main-card" class="card">
+            <h1 id="question">Do you love me?</h1>
+            <div class="button-group">
+                <button id="yes-btn" class="btn btn-yes">Yes ❤️</button>
+                <button id="no-btn" class="btn btn-no">No 💔</button>
+            </div>
+        </div>
+
+        <div id="success-popup" class="popup hidden">
+            <div class="popup-content">
+                <div class="hearts-container"></div>
+                <h1>Yay! I knew it! ❤️</h1>
+                <p>You're the best!</p>
+                <button id="close-btn" class="btn btn-yes">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas for confetti/heart animation -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
